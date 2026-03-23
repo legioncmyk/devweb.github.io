@@ -1,0 +1,21 @@
+{
+  "name": "zallstore-digital-hub",
+  "version": "1.0.0",
+  "description": "Marketplace digital premium accounts and creative services with vanilla SPA frontend and Express backend.",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "keywords": [
+    "marketplace",
+    "express",
+    "vanilla-js",
+    "spa"
+  ],
+  "author": "OpenAI",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

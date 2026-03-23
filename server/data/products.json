@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "CapCut Pro Sharing",
+    "category": "Video Editing",
+    "price": 45000,
+    "stock": 12,
+    "status": "tersedia",
+    "description": "Akun premium untuk editor mobile dengan akses fitur Pro lengkap."
+  },
+  {
+    "id": 2,
+    "name": "Canva Pro Team",
+    "category": "Design",
+    "price": 35000,
+    "stock": 15,
+    "status": "tersedia",
+    "description": "Template premium, brand kit, dan AI design tools untuk kebutuhan kreatif."
+  },
+  {
+    "id": 3,
+    "name": "Spotify Premium 1 Bulan",
+    "category": "Music",
+    "price": 28000,
+    "stock": 22,
+    "status": "tersedia",
+    "description": "Streaming bebas iklan dengan kualitas audio premium."
+  },
+  {
+    "id": 4,
+    "name": "Netflix Sharing 1P1U",
+    "category": "Streaming",
+    "price": 60000,
+    "stock": 0,
+    "status": "habis",
+    "description": "Akses tontonan premium untuk film, series, dan dokumenter terbaru."
+  },
+  {
+    "id": 5,
+    "name": "YouTube Premium Family",
+    "category": "Entertainment",
+    "price": 25000,
+    "stock": 8,
+    "status": "tersedia",
+    "description": "Nonton tanpa iklan, background play, dan YouTube Music premium."
+  }
+]
