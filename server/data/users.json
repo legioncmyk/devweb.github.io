@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Zallstore Member",
+    "email": "member@zallstore.com",
+    "password": "member123",
+    "role": "user"
+  },
+  {
+    "id": 2,
+    "name": "Creative Client",
+    "email": "client@zallstore.com",
+    "password": "client123",
+    "role": "user"
+  }
+]

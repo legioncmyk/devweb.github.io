@@ -1,0 +1,66 @@
+<section id="admin-auth" class="auth-panel page-enter">
+  <div class="tag">Admin Access</div>
+  <h3>Login admin dashboard</h3>
+  <p>Gunakan username <strong>admin</strong> dan password <strong>zallstore123</strong>.</p>
+  <form id="admin-login-form" class="form-grid cols-2">
+    <input type="text" name="username" placeholder="Username" required />
+    <input type="password" name="password" placeholder="Password" required />
+    <button class="btn btn-primary" type="submit">Masuk Admin</button>
+  </form>
+</section>
+
+<section id="admin-dashboard" class="hidden page-enter">
+  <div class="section-panel">
+    <div class="section-title">
+      <div>
+        <div class="tag">Admin Dashboard</div>
+        <h3>Kontrol penuh data produk</h3>
+      </div>
+      <div class="inline-actions">
+        <button class="btn" data-action="logout-admin">Logout Admin</button>
+      </div>
+    </div>
+    <div id="admin-stats" class="kpi-grid"></div>
+  </div>
+
+  <div class="grid cols-2" style="margin-top: 22px;">
+    <section class="auth-panel">
+      <div class="tag">Tambah Produk</div>
+      <h3>Input produk baru</h3>
+      <form id="product-form" class="form-grid">
+        <input type="text" name="name" placeholder="Nama produk" required />
+        <input type="text" name="category" placeholder="Kategori" required />
+        <input type="number" min="0" name="price" placeholder="Harga" required />
+        <input type="number" min="0" name="stock" placeholder="Stok" required />
+        <select name="status" required>
+          <option value="tersedia">tersedia</option>
+          <option value="habis">habis</option>
+        </select>
+        <input type="text" name="description" placeholder="Deskripsi singkat" required />
+        <button class="btn btn-primary" type="submit">Tambah Produk</button>
+      </form>
+    </section>
+
+    <section class="table-panel">
+      <div class="tag">Live CRUD</div>
+      <h3>Tabel produk modern</h3>
+      <p>Edit harga, stok, dan status langsung tanpa reload. Semua perubahan tersimpan ke file JSON backend.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Nama</th>
+              <th>Kategori</th>
+              <th>Harga</th>
+              <th>Stok</th>
+              <th>Status</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="admin-products-table"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+</section>
